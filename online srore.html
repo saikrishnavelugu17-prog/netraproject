@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Online Shopping Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+
+        <div class="logo">
+            <h2>🛍 ShopEase</h2>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#about us ">About Us</a>
+            <a href="#categories">Categories</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+        <!-- Third Navigation -->
+        <nav class="user-nav">
+            <a href="#cart">🛒 Cart <span id="cart-count">0</span></a>
+            <a href="#login">Login</a>
+            <a href="#register">Register</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Welcome to ShopEase</h1>
+
+        <p>
+            Discover amazing products at affordable prices.
+            Shop your favourite products online!
+        </p>
+
+        <a href="#categories" class="shop-btn">
+            Shop Now
+        </a>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            ShopEase is your one-stop online shopping destination.
+            We provide quality products, affordable prices,
+            and a convenient shopping experience.
+        </p>
+
+    </section>
+
+
+    <!-- Categories / Products Section -->
+    <section class="products" id="categories">
+
+        <h2>Our Featured Products</h2>
+
+        <p class="section-description">
+            Explore our latest and most popular products.
+        </p>
+
+        <div class="product-container">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                     alt="Headphones">
+
+                <h3>Wireless Headphones</h3>
+
+                <p class="description">
+                    High-quality wireless headphones
+                    with clear sound and comfortable design.
+                </p>
+
+                <h4>₹1,499</h4>
+
+                <button onclick="addToCart('Wireless Headphones',1499)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                     alt="Smart Watch">
+
+                <h3>Smart Watch</h3>
+
+                <p class="description">
+                    Stylish smartwatch with fitness tracking
+                    and smart notifications.
+                </p>
+
+                <h4>₹2,499</h4>
+
+                <button onclick="addToCart('Smart Watch',2499)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                     alt="Sports Shoes">
+
+                <h3>Sports Shoes</h3>
+
+                <p class="description">
+                    Comfortable and lightweight shoes
+                    suitable for everyday activities.
+                </p>
+
+                <h4>₹1,999</h4>
+
+                <button onclick="addToCart('Sports Shoes',1999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500"
+                     alt="Camera">
+
+                <h3>Digital Camera</h3>
+
+                <p class="description">
+                    Capture beautiful memories with
+                    this compact digital camera.
+                </p>
+
+                <h4>₹8,999</h4>
+
+                <button onclick="addToCart('Digital Camera',8999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500"
+                     alt="Smartphone">
+
+                <h3>Smartphone</h3>
+
+                <p class="description">
+                    Experience smooth performance,
+                    great photography, and modern features.
+                </p>
+
+                <h4>₹14,999</h4>
+
+                <button onclick="addToCart('Smartphone',14999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+                     alt="Laptop">
+
+                <h3>Laptop</h3>
+
+                <p class="description">
+                    Powerful laptop for work,
+                    education, and entertainment.
+                </p>
+
+                <h4>₹45,999</h4>
+
+                <button onclick="addToCart('Laptop',45999)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 7 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500"
+                     alt="Speaker">
+
+                <h3>Bluetooth Speaker</h3>
+
+                <p class="description">
+                    Portable speaker with powerful
+                    audio and wireless connectivity.
+                </p>
+
+                <h4>₹1,299</h4>
+
+                <button onclick="addToCart('Bluetooth Speaker',1299)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 8 -->
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
+                     alt="Handbag">
+
+                <h3>Fashion Handbag</h3>
+
+                <p class="description">
+                    Elegant handbag with a modern
+                    design for everyday use.
+                </p>
+
+                <h4>₹1,799</h4>
+
+                <button onclick="addToCart('Fashion Handbag',1799)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Cart Section -->
+    <section class="cart-section" id="cart">
+
+        <h2>Shopping Cart</h2>
+
+        <div id="cart-items">
+            Your cart is empty.
+        </div>
+
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: support@shopease.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
